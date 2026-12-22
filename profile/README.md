@@ -10,5 +10,3 @@ Learn more at [arise-ai.org](https://arise-ai.org/).
 - [MAST](https://github.com/ARISENetwork/mast): Clinically realistic benchmarks for evaluating medical AI capabilities.
 - [NOHARM](https://github.com/ARISENetwork/noharm): Code and released data for reproducing the First, Do NOHARM analysis.
 - [NOHARM analysis methods](https://github.com/ARISENetwork/noharm-registration): Preregistered analysis methods and reference code for the NOHARM specialist-adjudication study.
-
-<img src="arise-logo.png" alt="ARISE logo" width="160">
